@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kura | Unlock Japan with Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0A0A0B; color: white; overflow-x: hidden; }
+        .font-orbitron { font-family: 'Orbitron', sans-serif; }
+        
+        /* 헤더 스타일: 흰색 배경 */
+        .header-glass { background: #FFFFFF; border-bottom: 1px solid rgba(0, 0, 0, 0.1); }
+        
+        .neon-text { text-shadow: 0 0 15px rgba(45, 212, 191, 0.6); }
+        .hero-overlay { background: linear-gradient(to bottom, rgba(10, 10, 11, 0.4), #0A0A0B); }
+        
+        /* 히어로 섹션 배경 이미지: 첨부된 kuranight.jpeg 적용 */
+        .hero-bg {
+            background-image: url('kuranight.jpeg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .logo-glow { filter: drop-shadow(0 0 8px rgba(45, 212, 191, 0.4)); }
+    </style>
+</head>
+<body>
+
+    <header class="fixed w-full z-50 header-glass py-3 px-6 md:px-12 flex justify-between items-center text-black">
+        <div class="flex items-center gap-3">
+            <img src="Kura.png" "Kura Logo" class="h-10 w-10 logo-glow object-contain">
+            <div class="font-orbitron text-xl font-bold tracking-tighter text-black">KURA</div>
+        </div>
+        <nav class="hidden md:flex space-x-10 text-xs uppercase tracking-[0.2em] font-medium text-black">
+            <a href="#" class="hover:text-teal-600 transition">Concept</a>
+            <a href="#itinerary" class="hover:text-teal-600 transition">Itinerary</a>
+            <a href="#gourmet" class="hover:text-teal-600 transition">Gourmet</a>
+        </nav>
+        <button class="border border-black px-5 py-2 text-[10px] font-orbitron tracking-widest text-black hover:bg-black hover:text-white transition duration-500">
+            LAUNCH AI
+        </button>
+    </header>
+
+    <section class="relative h-screen flex flex-col justify-center items-center text-center hero-bg">
+        <div class="absolute inset-0 hero-overlay"></div>
+        
+        <div class="relative z-10 px-4" data-aos="fade-up" data-aos-duration="1500">
+            <span class="font-orbitron text-teal-400 tracking-[0.5em] text-sm mb-4 block">AI-POWERED CONCIERGE</span>
+            <h1 class="font-orbitron text-5xl md:text-8xl font-bold mb-6 tracking-tighter text-white">
+                Unlock Japan <br><span class="text-white neon-text opacity-90">With Intelligence.</span>
+            </h1>
+            <p class="text-gray-300 max-w-2xl mx-auto mb-10 text-sm md:text-base font-light leading-relaxed">
+                전통의 깊이와 미래의 기술이 공존하는 곳. <br>
+                쿠라의 AI가 요코하마의 숨겨진 보물창고를 당신의 손에 쥐어드립니다.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#itinerary" class="bg-teal-500 text-black px-10 py-4 font-bold text-xs font-orbitron tracking-widest hover:bg-white transition duration-300">EXPLORE VAULT</a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50">
+            <div class="w-[1px] h-12 bg-gradient-to-b from-teal-500 to-transparent mx-auto"></div>
+        </div>
+    </section>
+
+    <section id="itinerary" class="py-32 px-6 max-w-7xl mx-auto relative z-10">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-6">
+            <div data-aos="fade-right">
+                <h2 class="font-orbitron text-4xl font-bold tracking-tight">01. THE JOURNEY</h2>
+                <p class="text-teal-500 font-orbitron mt-2 tracking-widest">3-DAY LUXURY PROTOCOL</p>
+            </div>
+            <p class="text-gray-500 text-sm max-w-xs text-right hidden md:block">AI 최적화 경로를 통해 이동 시간을 최소화하고 미식과 체험의 밀도를 높였습니다.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div class="group" data-aos="fade-up" data-aos-delay="100">
+                <div class="bg-[#111] p-8 rounded-2xl border border-white/5 group-hover:border-teal-500/30 transition-all duration-500">
+                    <h3 class="font-orbitron text-teal-400 mb-6 text-xl tracking-widest">DAY 01</h3>
+                    <ul class="space-y-5 text-sm text-gray-400 font-light">
+                        <li class="flex gap-4"><span class="text-white font-mono">10:30</span> 사쿠라기초 리무진 체크인</li>
+                        <li class="flex gap-4"><span class="text-white font-mono">11:00</span> 에어 캐빈 프라이빗 캡슐</li>
+                        <li class="flex gap-4"><span class="text-white font-mono">12:30</span> 철판요리 '세리나' 고베규</li>
+                        <li class="flex gap-4"><span class="text-white font-mono">14:30</span> 이노베이션 AI 뮤지엄</li>
+                        <li class="flex gap-4"><span class="text-white font-mono">19:00</span> 'OZIO' 270도 야경 디너</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="group" data-aos="fade-up" data-aos-delay="200">
+                <div class="bg-[#111] p-8 rounded-2xl border-t-4 border-teal-500 shadow-2xl shadow-teal-500/10">
+                    <h3 class="font-orbitron text-teal-400 mb-6 text-xl tracking-widest">DAY 02</h3>
+                    <ul class="space-y-5 text-sm text-gray-400 font-light">
+                        <li class="flex gap-4"><span class="text-white font-mono">10:00</span> S/PARK AI 맞춤 스킨케어</li>
+                        <li class="flex gap-4"><span class="text-white font-mono">12:00</span> 가쓰레쓰안 프리미엄 런치</li>
+                        <li class="flex gap-4"><span class="text-white font-mono">14:00</span> 건담 팩토리 프라이빗 투어</li>
+                        <li class="flex gap-4"><span class="text-white font-mono">18:30</span> 빌보드 라이브 공연 & 디너</li>
+                        <li class="flex gap-4"><span class="text-white font-mono">21:00</span> 바쇼미치 시크릿 위스키 바</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="group" data-aos="fade-up" data-aos-delay="300">
+                <div class="bg-[#111] p-8 rounded-2xl border border-white/5 group-hover:border-teal-500/30 transition-all duration-500">
+                    <h3 class="font-orbitron text-teal-400 mb-6 text-xl tracking-widest">DAY 03</h3>
+                    <ul class="space-y-5 text-sm text-gray-400 font-light">
+                        <li class="flex gap-4"><span class="text-white font-mono">09:30</span> 산케이엔 프라이빗 다도</li>
+                        <li class="flex gap-4"><span class="text-white font-mono">11:30</span> 만친로 황제식 딤섬 코스</li>
+                        <li class="flex gap-4"><span class="text-white font-mono">14:00</span> 만요클럽 해안 노천 족욕</li>
+                        <li class="flex gap-4"><span class="text-white font-mono">16:30</span> AI 커스텀 컵라면 제작</li>
+                        <li class="flex gap-4"><span class="text-white font-mono">18:00</span> 리무진 공항/도쿄 샌딩</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gourmet" class="py-32 bg-[#050506] relative z-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20" data-aos="fade-up">
+                <h2 class="font-orbitron text-4xl font-bold tracking-tight">02. THE GOURMET</h2>
+                <div class="h-1 w-20 bg-teal-500 mx-auto mt-4"></div>
+            </div>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="relative group cursor-pointer overflow-hidden rounded-xl bg-gray-900" data-aos="zoom-in">
+                    <img src="세리나.jpg" "Serina" class="h-[400px] w-full object-cover opacity-60 group-hover:scale-110 transition duration-700">
+                    <div class="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black via-black/80 to-transparent text-white">
+                        <p class="text-teal-400 text-xs font-bold mb-2 tracking-widest uppercase font-orbitron">Kobe Beef</p>
+                        <h4 class="text-2xl font-bold mb-2 italic">세리나 (Serina)</h4>
+                    </div>
+                </div>
+
+                <div class="relative group cursor-pointer overflow-hidden rounded-xl bg-gray-900" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="가쓰레쓰안.jpg" "Katsuretsu-an" class="h-[400px] w-full object-cover opacity-60 group-hover:scale-110 transition duration-700">
+                    <div class="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black via-black/80 to-transparent text-white">
+                        <p class="text-teal-400 text-xs font-bold mb-2 tracking-widest uppercase font-orbitron">Tradition</p>
+                        <h4 class="text-2xl font-bold mb-2 italic">가쓰레쓰안</h4>
+                    </div>
+                </div>
+
+                <div class="relative group cursor-pointer overflow-hidden rounded-xl bg-gray-900" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="만친로.png" "Manchinro" class="h-[400px] w-full object-cover opacity-60 group-hover:scale-110 transition duration-700">
+                    <div class="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black via-black/80 to-transparent text-white">
+                        <p class="text-teal-400 text-xs font-bold mb-2 tracking-widest uppercase font-orbitron">Cantonese</p>
+                        <h4 class="text-2xl font-bold mb-2 italic">만친로 (Manchinro)</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 px-6 border-t border-white/5 bg-[#0A0A0B] relative z-10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10 text-center">
+            <div class="flex items-center gap-4 text-left">
+                <img src="Kurawhite.png" "Kura Logo" class="h-10 w-10 object-contain opacity-70">
+                <div>
+                    <div class="font-orbitron text-2xl font-bold text-white mb-1">KURA</div>
+                    <p class="text-gray-500 text-xs tracking-widest font-orbitron">UNLOCK JAPAN WITH INTELLIGENCE</p>
+                </div>
+            </div>
+            <div class="flex space-x-10 text-[10px] tracking-[0.3em] font-medium text-gray-400 font-orbitron">
+                <a href="#" class="hover:text-white transition">INSTAGRAM</a>
+                <a href="#" class="hover:text-white transition">X (TWITTER)</a>
+                <a href="#" class="hover:text-white transition">CONTACT</a>
+            </div>
+            <p class="text-gray-600 text-[10px] font-mono">© 2026 KURA JAPAN. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, easing: 'ease-in-out', once: true });
+    </script>
+</body>
+</html>
